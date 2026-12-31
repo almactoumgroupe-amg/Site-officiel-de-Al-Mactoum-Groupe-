@@ -1,249 +1,84 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Al Mactoum Groupe – Une nouvelle étape</title>
-<meta name="claude:search" content="Page d'annonce animée du lancement du site web officiel d'Al Mactoum Groupe, avec présentation de ses activités, produits et services et un lien vers le site.">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,600;9..144,800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Al Mactoum Groupe (AMG) — Investir, entreprendre et développer des activités à impact au Sénégal et en Afrique.">
+<title>Al Mactoum Groupe | Agir pour impacter positivement</title>
 <style>
-  :root {
-    --forest: #0E3B2C;
-    --forest-deep: #082419;
-    --sand: #F4EDE0;
-    --ochre: #C9922E;
-    --ink: #16201B;
-    --muted: #5B6B62;
-    color-scheme: light;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --sand: #0E1F18;
-      --forest: #CFE3D6;
-      --forest-deep: #0A1812;
-      --ink: #EEF3EE;
-      --muted: #9FB3A6;
-      --ochre: #E0AE54;
-      color-scheme: dark;
-    }
-  }
-  :root[data-theme="dark"] {
-    --sand: #0E1F18;
-    --forest: #CFE3D6;
-    --forest-deep: #0A1812;
-    --ink: #EEF3EE;
-    --muted: #9FB3A6;
-    --ochre: #E0AE54;
-    color-scheme: dark;
-  }
-
-  *, *::before, *::after { box-sizing: border-box; }
-  :root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
-  html, body { height: 100%; }
-  body {
-    margin: 0;
-    background: var(--sand);
-    color: var(--ink);
-    font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
-    line-height: 1.6;
-    overflow-x: hidden;
-  }
-
-  main {
-    min-height: 100%;
-    display: grid;
-    place-items: center;
-    padding: clamp(24px, 6vw, 72px) clamp(20px, 6vw, 64px);
-  }
-  .wrap {
-    width: 100%;
-    max-width: 880px;
-    display: grid;
-    gap: clamp(28px, 4vw, 44px);
-  }
-
-  .scene {
-    width: 100%;
-    max-width: 260px;
-    justify-self: center;
-    color: var(--forest);
-  }
-  .scene svg { width: 100%; height: auto; display: block; overflow: visible; }
-  .scene .horizon { stroke: var(--ochre); stroke-width: 2; stroke-linecap: round;
-    stroke-dasharray: 220; stroke-dashoffset: 220; animation: draw 2.2s ease-in-out 0.2s forwards; }
-  .scene .stem { stroke: currentColor; stroke-width: 3; fill: none; stroke-linecap: round;
-    stroke-dasharray: 160; stroke-dashoffset: 160; animation: draw 2.8s cubic-bezier(.4,0,.2,1) 1.6s forwards; }
-  .scene .leaf-l { fill: currentColor; transform-origin: 100px 130px; transform: scale(0);
-    animation: grow 1.4s cubic-bezier(.2,.9,.3,1.15) 4.0s forwards; }
-  .scene .leaf-r { fill: var(--ochre); transform-origin: 100px 110px; transform: scale(0);
-    animation: grow 1.4s cubic-bezier(.2,.9,.3,1.15) 4.6s forwards; }
-  .scene .sun { fill: var(--ochre); transform-origin: 100px 60px; transform: scale(0);
-    animation: grow 1.8s cubic-bezier(.2,.9,.3,1.15) 5.2s forwards; }
-
-  @keyframes draw { to { stroke-dashoffset: 0; } }
-  @keyframes grow { to { transform: scale(1); } }
-
-  .kicker {
-    margin: 0;
-    font-size: 15px;
-    color: var(--muted);
-    opacity: 0;
-    animation: rise 1.4s ease-out 0.5s forwards;
-  }
-  h1 {
-    margin: 0;
-    font-family: "Fraunces", Georgia, "Times New Roman", serif;
-    font-weight: 300;
-    font-variation-settings: "opsz" 144;
-    font-size: clamp(2.4rem, 7vw, 4.6rem);
-    line-height: 1.02;
-    letter-spacing: -0.02em;
-  }
-  h1 .word { display: inline-block; opacity: 0; transform: translateY(0.35em);
-    animation: wordIn 1.2s cubic-bezier(.2,.8,.2,1) forwards; }
-  h1 .word.strong { font-weight: 800; color: var(--forest); }
-  h1 .word:nth-child(1) { animation-delay: 0.9s; }
-  h1 .word:nth-child(2) { animation-delay: 1.1s; }
-  h1 .word:nth-child(3) { animation-delay: 1.3s; }
-  h1 .word:nth-child(4) { animation-delay: 1.6s; }
-  h1 .word:nth-child(5) { animation-delay: 1.8s; }
-  h1 .word:nth-child(6) { animation-delay: 2.0s; }
-  h1 .word:nth-child(7) { animation-delay: 2.2s; }
-  h1 .word:nth-child(8) { animation-delay: 2.4s; }
-  h1 .word:nth-child(9) { animation-delay: 2.6s; }
-
-  .lead {
-    margin: 0;
-    font-family: "Fraunces", Georgia, serif;
-    font-weight: 300;
-    font-size: clamp(1.25rem, 2.6vw, 1.6rem);
-    line-height: 1.4;
-    max-width: 34em;
-    opacity: 0;
-    animation: rise 1.6s ease-out 3.0s forwards;
-  }
-  .body {
-    display: grid;
-    gap: 16px;
-    max-width: 38em;
-    color: var(--ink);
-    font-size: 1.02rem;
-    opacity: 0;
-    animation: rise 1.6s ease-out 3.8s forwards;
-  }
-  .body p { margin: 0; }
-  .promise {
-    border-left: 3px solid var(--ochre);
-    padding-left: 18px;
-    font-weight: 500;
-  }
-
-  .cta {
-    justify-self: start;
-    display: inline-flex;
-    align-items: center;
-    gap: 12px;
-    padding: 16px 26px;
-    background: var(--forest);
-    color: var(--sand);
-    text-decoration: none;
-    font-weight: 700;
-    border-radius: 999px;
-    opacity: 0;
-    animation: rise 1.4s ease-out 4.6s forwards;
-    transition: background .4s ease, transform .4s ease;
-  }
-  .cta:hover { background: var(--forest-deep); transform: translateY(-2px); }
-  .cta:focus-visible { outline: 3px solid var(--ochre); outline-offset: 4px; }
-  .cta .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--ochre); }
-
-  footer {
-    margin-top: clamp(16px, 4vw, 32px);
-    padding-top: 22px;
-    border-top: 1px solid color-mix(in srgb, var(--forest) 18%, transparent);
-    font-family: "Fraunces", Georgia, serif;
-    font-style: italic;
-    font-size: 1.2rem;
-    color: var(--forest);
-    opacity: 0;
-    animation: rise 1.6s ease-out 5.4s forwards;
-  }
-
-  @keyframes rise {
-    from { opacity: 0; transform: translateY(18px); }
-    to { opacity: 1; transform: none; }
-  }
-  @keyframes wordIn {
-    to { opacity: 1; transform: none; }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after {
-      animation-duration: 0.01ms !important;
-      animation-delay: 0ms !important;
-      animation-iteration-count: 1 !important;
-      transition: none !important;
-    }
-    .scene .horizon, .scene .stem { stroke-dashoffset: 0; }
-    .scene .leaf-l, .scene .leaf-r, .scene .sun { transform: scale(1); }
-    .kicker, .lead, .body, .cta, footer, h1 .word { opacity: 1; transform: none; }
-  }
-
-  @media (min-width: 760px) {
-    .hero { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 40px; }
-    .hero .scene { order: 2; max-width: 240px; }
-  }
+:root{--green:#075b43;--deep:#063d30;--gold:#d6ad45;--cream:#f7f6ef;--ink:#17251f;--muted:#68766f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;background:#fffF;backdrop-filter:blur(12px);border-bottom:1px solid #e8eee9;z-index:10}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--green);letter-spacing:.4px}.logo{width:42px;height:42px;border-radius:12px;background:var(--green);color:var(--gold);display:grid;place-items:center;font-weight:900;font-size:17px;border:2px solid var(--gold)}
+nav{display:flex;gap:22px;align-items:center;font-size:14px;font-weight:600}nav a:hover{color:var(--green)}.navbtn,.btn{display:inline-block;background:var(--gold);color:#1c281f;padding:11px 18px;border-radius:7px;font-weight:800}
+.hero{background:linear-gradient(115deg,rgba(4,48,36,.96),rgba(7,91,67,.88)),radial-gradient(circle at 85% 20%,#d6ad45,transparent 35%);color:white;padding:100px 0 90px;overflow:hidden}
+.eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(38px,6vw,66px);line-height:1.08;max-width:780px;margin:18px 0}.hero p{font-size:18px;color:#e4eee8;max-width:650px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn-outline{display:inline-block;border:1px solid #dce9e2;color:white;padding:10px 18px;border-radius:7px;font-weight:700}
+section{padding:76px 0}.section-head{max-width:700px;margin-bottom:34px}.section-head h2{font-size:clamp(28px,4vw,40px);line-height:1.15;color:var(--deep);margin:8px 0 12px}.section-head p{color:var(--muted);margin:0}.about{background:var(--cream)}.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:start}.about-grid p{color:var(--ink);margin:0 0 16px}.statement{background:var(--green);color:#fff;padding:34px;border-radius:14px;border-bottom:5px solid var(--gold)}.statement strong{color:var(--gold);font-size:13px;letter-spacing:1.5px}.statement p{font-size:23px;line-height:1.4;margin:12px 0 0}
+.about-list{margin:0;padding-left:20px}.about-list li{margin-bottom:8px}.about-sub{margin-top:44px}.about-sub h3{color:var(--deep);font-size:22px;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.tile{border:1px solid #e4ebe6;border-radius:12px;padding:24px;background:white;transition:.2s}.tile:hover{transform:translateY(-4px);box-shadow:0 12px 30px #1232}.symbol{width:44px;height:44px;border-radius:10px;background:#eaf3ee;color:var(--green);display:grid;place-items:center;font-size:22px}.tile h3{margin:15px 0 7px;color:var(--deep)}.tile p{margin:0;color:var(--muted);font-size:14px}
+.shop{background:#f8faf8}.product{border:1px solid #e1e9e3;border-radius:12px;overflow:hidden;background:white}.product-visual{height:170px;background:linear-gradient(135deg,#e5eee8,#f8f1dc);display:grid;place-items:center;font-size:42px;color:var(--green)}.product-info{padding:18px}.product-info h3{margin:0 0 5px}.product-info p{margin:0 0 14px;color:var(--muted);font-size:14px}.small-link{color:var(--green);font-weight:800;font-size:14px}
+.callout{background:var(--deep);color:white;text-align:center;padding:58px 20px}.callout h2{font-size:34px;margin:0 0 10px}.callout p{color:#dce8e1;max-width:650px;margin:0 auto 22px}.callout-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+footer{background:#062d23;color:#dce8e1;padding:38px 0}.footer-grid{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.footer-brand{font-weight:800;color:white}.copyright{font-size:12px;color:#a9beb3;margin-top:25px;border-top:1px solid #ffffff22;padding-top:18px}.footer-links{display:flex;gap:16px;flex-wrap:wrap;margin-top:8px}.footer-links a{color:#dce8e1;font-weight:700}
+.notice{font-size:12px;color:#6b766f;margin-top:18px}
+@media(max-width:760px){nav{display:none}.hero{padding:75px 0}.about-grid{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}section{padding:58px 0}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.hero p{font-size:16px}.statement p{font-size:20px}}
 </style>
 </head>
 <body>
+<header><div class="wrap nav">
+<a class="brand" href="#accueil"><span class="logo">AMG</span><span>AL MACTOUM GROUPE</span></a>
+<nav><a href="#groupe">Le Groupe</a><a href="#secteurs">Secteurs</a><a href="#boutique">Boutique</a><a href="#contact">Contact</a></nav>
+<a class="navbtn" href="#boutique">Découvrir</a>
+</div></header>
 <main>
-  <div class="wrap">
-    <div class="hero">
-      <div>
-        <p class="kicker">Lancement de notre site web officiel</p>
-        <h1>
-          <span class="word">Al</span>
-          <span class="word strong">Mactoum</span>
-          <span class="word strong">Groupe</span><br>
-          <span class="word">une</span>
-          <span class="word">nouvelle</span>
-          <span class="word">étape,</span>
-          <span class="word">une</span>
-          <span class="word">nouvelle</span>
-          <span class="word">vision&nbsp;!</span>
-        </h1>
-      </div>
-
-      <div class="scene" aria-hidden="true">
-        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-          <circle class="sun" cx="100" cy="60" r="26" />
-          <line class="horizon" x1="20" y1="170" x2="180" y2="170" />
-          <path class="stem" d="M100 168 C100 140, 98 120, 100 100" />
-          <path class="leaf-l" d="M100 130 C80 130, 62 116, 58 96 C80 96, 96 108, 100 130 Z" />
-          <path class="leaf-r" d="M100 110 C120 110, 138 96, 142 76 C120 76, 104 88, 100 110 Z" />
-        </svg>
-      </div>
-    </div>
-
-    <p class="lead">Al Mactoum Groupe franchit une nouvelle étape : son site web officiel est désormais en ligne.</p>
-
-    <div class="body">
-      <p>Retrouvez-nous en ligne pour découvrir notre univers, nos ambitions et les opportunités que nous vous proposons.</p>
-      <p>Notre objectif est simple : rapprocher nos services de vous, faciliter nos échanges et bâtir une relation de confiance durable avec nos clients et partenaires.</p>
-      <p class="promise">Une vision, des ambitions, un engagement : agir pour avoir un impact positif.</p>
-    </div>
-
-    <a class="cta" href="https://almactoumgroupe-amg.github.io/Site-officiel-de-Al-Mactoum-Groupe-/" target="_blank" rel="noopener">
-      <span class="dot" aria-hidden="true"></span>
-      Découvrir le site
-    </a>
-
-    <footer>Ensemble, construisons l'avenir&nbsp;!</footer>
-  </div>
-</main>
-</body>
-</html>ct-visual">🧕</div><div class="product-info"><h3>Mode & habillement</h3><p>Des articles choisis avec attention pour le quotidien et les occasions.</p><a class="small-link" href="#contact">Demander le catalogue →</a></div></article>
+<section class="hero" id="accueil"><div class="wrap">
+<div class="eyebrow">Groupe entrepreneurial sénégalais</div>
+<h1>Investir aujourd'hui.<br>Construire l'avenir.</h1>
+<p>Al Mactoum Groupe développe des activités et accompagne des initiatives entrepreneuriales dans des secteurs stratégiques, avec une ambition : créer de la valeur et contribuer positivement au développement du Sénégal et de l'Afrique.</p>
+<div class="hero-actions"><a class="btn" href="#boutique">Découvrir nos offres</a><a class="btn-outline" href="#groupe">Qui sommes-nous ?</a></div>
+</div></section>
+<section class="about" id="groupe"><div class="wrap">
+<div class="eyebrow">À propos</div>
+<div class="section-head"><h2>AL MACTOUM GROUPE (AMG)</h2><p>Agir pour impacter positivement.</p></div>
+<div class="about-grid">
+<div>
+<p>Al Mactoum Groupe est une initiative entrepreneuriale sénégalaise qui ambitionne de contribuer au développement économique et social à travers le commerce, l'agriculture, l'agroalimentaire, l'élevage, l'éducation et la formation.</p>
+<p>Notre vision est de bâtir un groupe diversifié, dynamique et responsable, fondé sur l'esprit d'entreprise, l'innovation, la qualité et les valeurs éthiques.</p>
+<p>Nous œuvrons à promouvoir les produits et services qui répondent aux besoins des populations, tout en valorisant les ressources locales et le potentiel économique du Sénégal.</p>
+</div>
+<div class="statement"><strong>NOTRE VISION</strong><p>Devenir un groupe entrepreneurial de référence, participant activement à la transformation économique et sociale du Sénégal et de l'Afrique.</p></div>
+</div>
+<div class="about-sub"><h3>Nos domaines d'activité</h3>
+<ul class="about-list">
+<li><strong>Commerce et distribution</strong> : commercialisation de produits et services répondant aux besoins des consommateurs.</li>
+<li><strong>Agriculture et agro-industrie</strong> : production, transformation et valorisation des ressources agricoles.</li>
+<li><strong>Élevage</strong> : développement d'activités d'élevage et de commercialisation de produits animaux.</li>
+<li><strong>Éducation et formation</strong> : promotion du savoir, de la formation et du développement des compétences.</li>
+<li><strong>Conseil et accompagnement</strong> : contribution aux initiatives entrepreneuriales et économiques.</li>
+</ul></div>
+<div class="about-sub"><h3>Nos valeurs</h3>
+<ul class="about-list">
+<li>Intégrité et éthique.</li>
+<li>Responsabilité et engagement.</li>
+<li>Innovation et ambition.</li>
+<li>Qualité et satisfaction du client.</li>
+<li>Impact économique et social.</li>
+</ul></div>
+</div></section>
+<section id="secteurs"><div class="wrap"><div class="section-head"><div class="eyebrow">Nos domaines d'intervention</div><h2>Des secteurs essentiels à la transformation économique</h2><p>AMG porte une vision multisectorielle et entend développer des projets adaptés aux besoins et aux opportunités de nos territoires.</p></div>
+<div class="grid">
+<article class="tile"><div class="symbol">🌱</div><h3>Agriculture & élevage</h3><p>Production agricole, élevage et valorisation des ressources locales.</p></article>
+<article class="tile"><div class="symbol">🏭</div><h3>Agro-industrie & industrie</h3><p>Transformation, fabrication et développement de chaînes de valeur.</p></article>
+<article class="tile"><div class="symbol">⚡</div><h3>Énergie</h3><p>Solutions énergétiques et initiatives favorisant un développement durable.</p></article>
+<article class="tile"><div class="symbol">🤝</div><h3>Services</h3><p>Offres et solutions répondant aux besoins des particuliers et des organisations.</p></article>
+<article class="tile"><div class="symbol">📚</div><h3>Éducation & formation</h3><p>Transmission des compétences, formation et accompagnement des talents.</p></article>
+<article class="tile"><div class="symbol">💡</div><h3>Technologies</h3><p>Innovation numérique et adoption de solutions technologiques utiles.</p></article>
+</div></div></section>
+<section class="shop" id="boutique"><div class="wrap"><div class="section-head"><div class="eyebrow">Espace commercial</div><h2>Découvrez nos offres</h2><p>Retrouvez ici une sélection de produits et de services proposés par AMG. Contactez-nous pour connaître les disponibilités, les prix et les modalités de livraison.</p></div>
+<div class="grid">
+<article class="product"><div class="product-visual">⌚</div><div class="product-info"><h3>Montre homme</h3><p>Un design masculin, élégant et moderne, idéal pour le travail, les sorties et les grandes occasions.</p><p><strong style="color:var(--deep)">Prix : 5 000 FCFA</strong><br>Paiement : Wave ou Orange Money, après confirmation sur WhatsApp.</p><a class="small-link" href="https://wa.me/221783031057?text=Salam%20Al%20Mactoum%20Groupe%2C%20je%20souhaite%20commander%20la%20montre%20homme%20%285%20000%20FCFA%29." target="_blank" rel="noopener">Commander sur WhatsApp →</a></div></article>
+<article class="product"><div class="product-visual">🧕</div><div class="product-info"><h3>Mode & habillement</h3><p>Des articles choisis avec attention pour le quotidien et les occasions.</p><a class="small-link" href="#contact">Demander le catalogue →</a></div></article>
 <article class="product"><div class="product-visual">🌈</div><div class="product-info"><h3>Eau de toilette LIFE</h3><p>Life in colors : cinq parfums fruités de 50 ml, légers et rafraîchissants au quotidien.</p><p><strong style="color:var(--deep)">Prix : 2 000 FCFA</strong><br>Paiement : Wave ou Orange Money, après confirmation sur WhatsApp.</p><a class="small-link" href="https://wa.me/221783031057?text=Salam%20Al%20Mactoum%20Groupe%2C%20je%20souhaite%20commander%20l%27eau%20de%20toilette%20LIFE%20%282%20000%20FCFA%29." target="_blank" rel="noopener">Commander sur WhatsApp →</a></div></article>
 </div><p class="notice">Les catégories présentées sont une première maquette. Les produits, photos, prix et stocks seront ajoutés selon le catalogue réel.</p>
 </div></section>
@@ -251,6 +86,12 @@
 <div class="grid">
 <article class="tile"><div class="symbol">✉</div><h3>Courriel</h3><p>almactoumgroupe@gmail.com</p></article>
 <article class="tile"><div class="symbol">📱</div><h3>WhatsApp</h3><p>+221 78 303 10 57</p><a class="small-link" href="https://wa.me/221783031057?text=Salam%20Al%20Mactoum%20Groupe%2C%20je%20souhaite%20avoir%20des%20renseignements." target="_blank" rel="noopener">Écrire sur WhatsApp →</a></article>
+<article class="tile"><div class="symbol">📍</div><h3>Implantation</h3><p>Dakar, Sénégal</p></article>
+</div></div></section>
+<section class="callout"><h2>Agir pour impacter positivement.</h2><p>Al Mactoum Groupe — investir, entreprendre et contribuer au développement.</p><div class="callout-actions"><a class="btn" href="https://wa.me/221783031057?text=Salam%20Al%20Mactoum%20Groupe%2C%20je%20souhaite%20entrer%20en%20contact." target="_blank" rel="noopener">Contacter AMG sur WhatsApp</a><a class="btn-outline" href="https://www.facebook.com/share/19Jucy42qM/" target="_blank" rel="noopener">Facebook</a><a class="btn-outline" href="https://www.instagram.com/almactoumgroupe/" target="_blank" rel="noopener">Instagram</a><a class="btn-outline" href="https://www.tiktok.com/@cheikhtidiane20.07" target="_blank" rel="noopener">TikTok</a></div></section>
+</main>
+<footer><div class="wrap"><div class="footer-grid"><div><div class="footer-brand">AL MACTOUM GROUPE (AMG)</div><div>Agir pour impacter positivement.</div><div class="footer-links"><a href="https://www.facebook.com/share/19Jucy42qM/" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/almactoumgroupe/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@cheikhtidiane20.07" target="_blank" rel="noopener">TikTok</a></div></div><div><a href="#groupe">Le Groupe</a>　·　<a href="#secteurs">Secteurs</a>　·　<a href="#boutique">Boutique</a>　·　<a href="#contact">Contact</a></div></div><div class="copyright">© 2026 Al Mactoum Groupe. Tous droits réservés. <br>Cette maquette est une première version de présentation et ne constitue pas une boutique avec paiement en ligne.</div></div></footer>
+</body></html>57</p><a class="small-link" href="https://wa.me/221783031057?text=Salam%20Al%20Mactoum%20Groupe%2C%20je%20souhaite%20avoir%20des%20renseignements." target="_blank" rel="noopener">Écrire sur WhatsApp →</a></article>
 <article class="tile"><div class="symbol">📍</div><h3>Implantation</h3><p>Dakar, Sénégal</p></article>
 </div></div></section>
 <section class="callout"><h2>Agir pour impacter positivement.</h2><p>Al Mactoum Groupe — investir, entreprendre et contribuer au développement.</p><div class="callout-actions"><a class="btn" href="https://wa.me/221783031057?text=Salam%20Al%20Mactoum%20Groupe%2C%20je%20souhaite%20entrer%20en%20contact." target="_blank" rel="noopener">Contacter AMG sur WhatsApp</a><a class="btn-outline" href="https://www.facebook.com/share/19Jucy42qM/" target="_blank" rel="noopener">Facebook</a><a class="btn-outline" href="https://www.instagram.com/almactoumgroupe/" target="_blank" rel="noopener">Instagram</a><a class="btn-outline" href="https://www.tiktok.com/@cheikhtidiane20.07" target="_blank" rel="noopener">TikTok</a></div></section>
